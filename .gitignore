@@ -11,3 +11,26 @@ venv/
 
 # VS Code
 .vscode/
+
+# Ignore all Terraform variable files
+*.tfvars
+*.tfvars.json
+
+
+# Terraform saved plan files
+*tfplan*
+*.tfplan
+crash.log
+
+
+# Deployment artifacts
+*.zip
+
+# macOS
+.DS_Store
+# Terraform exclusions
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json

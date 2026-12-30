@@ -27,6 +27,10 @@ def get_access_token():
     # Request OAuth token
     response = requests.post(token_url, data=token_data, timeout=10)
 
+    if not response.ok:
+        print(response.status_code)
+        print(response.text)
+
     # Check response
     response.raise_for_status()
 
